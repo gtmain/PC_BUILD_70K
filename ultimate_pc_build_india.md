@@ -1,9 +1,5 @@
 # Ryzen 7 9800X3D + RTX 5090 Build (India)
 
-# Ryzen 7 9800X3D + RTX 5090 Build
-
-# Ryzen 7 9800X3D + RTX 5090 Build
-
 | Part | Model | Compatibility |
 |---|---|---|
 | CPU | AMD Ryzen 7 9800X3D | AM5 |
